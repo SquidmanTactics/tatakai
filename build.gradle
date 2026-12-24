@@ -30,7 +30,7 @@ dependencies {
 	// Fabric API. This is technically optional, but you probably want it anyway.
 	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
 }
-
+//comment to test nils code and github skills to see if he was reading and paying attention
 processResources {
 	def version = project.version
 	inputs.property "version", version
